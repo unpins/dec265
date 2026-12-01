@@ -67,5 +67,4 @@ The [Releases](https://github.com/unpins/dec265/releases) page has standalone bi
   as a static archive (no companion `.so`/`.dylib`) and defines
   `LIBDE265_STATIC_BUILD`, so the API header isn't decorated with
   `__declspec(dllimport)` on Windows.
-- **Windows:** built with mingw-w64.
 - No man page upstream, so none is embedded.
