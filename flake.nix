@@ -72,6 +72,7 @@
     ulib.mkStandaloneFlake {
       inherit self;
       name = "dec265";
+      license = "LGPL-3.0-or-later";
 
       # Build via the unpin-llvm engine + emit a bitcode multicall module.
       engine = "unpin-llvm";
